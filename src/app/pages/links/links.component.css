@@ -1,0 +1,104 @@
+*{
+    font-family: "Inter", sans-serif;
+}
+
+main{
+    background-color: black;
+    color: white;
+}
+
+h4{
+    font-weight: 200;
+    font-size: 28px;
+    line-height: 32px;
+}
+
+span{
+    font-weight: 200;
+    font-size: 18px;
+}
+
+.top-78{
+    top: 78% !important;
+}
+
+.banner a img{
+    max-width: 620px;
+    width: 100%;
+    transition: all 0.3s ease;
+}
+
+.redes{
+    transition: all 0.3s ease;
+    width: 24px;
+}
+
+.redes:hover{
+    transform: scale(1.30);
+}
+
+.banner a img:hover{
+    transform: scale(1.05);
+}
+
+.katelline-mobile{
+    display: none;
+}
+
+@media (max-width: 768px) {
+   .top-78{
+    top: 92% !important;
+   }
+
+   #banners{
+    margin-top: 100px !important;
+   }
+}
+
+@media (max-width: 480px) {
+    .top-78{
+        top: 92% !important;
+    }
+
+    #banners{
+        margin-top: 100px !important;
+    }
+}
+
+@media(max-width: 625px) {
+    .top-78{
+        top: 110% !important;
+    }
+
+    #banners{
+        margin-top: 140px !important;
+    }
+}
+
+@media(max-width: 500px) {
+    .top-78{
+        top: 136% !important;
+    }
+
+    #banners{
+        margin-top: 168px !important;
+    }
+}
+
+@media(max-width: 425px){
+    .katelline-mobile{
+        display: block !important;
+    }
+    
+    .katelline-desk{
+        display: none !important;
+    }
+
+    .top-78{
+        top: 84% !important;
+    }
+
+    #banners{
+        margin-top: 30px !important;
+    }
+}

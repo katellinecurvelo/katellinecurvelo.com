@@ -1,0 +1,469 @@
+<main class="wrapper">
+
+    <section id="home" class="position-relative" style="z-index: 10;">
+        <div class="marquee-container">
+            <p class="marquee-text text-nowrap fw-bolder">
+                🚀 {{'nav' | translate}} • 🚀 {{'nav' | translate}} •
+                🚀 {{'nav' | translate}} • 🚀 {{'nav' | translate}} •
+                🚀 {{'nav' | translate}} • 🚀 {{'nav' | translate}} •
+                🚀 {{'nav' | translate}} • 🚀 {{'nav' | translate}} •
+                🚀 {{'nav' | translate}} • 🚀 {{'nav' | translate}} •
+                🚀 {{'nav' | translate}} • 🚀 {{'nav' | translate}} •
+                🚀 {{'nav' | translate}} • 🚀 {{'nav' | translate}} •
+                🚀 {{'nav' | translate}} • 🚀 {{'nav' | translate}} •
+                🚀 {{'nav' | translate}} • 🚀 {{'nav' | translate}} •
+            </p>
+        </div>
+        <div class="container py-3">
+            <div class="d-flex justify-content-between align-items-center">
+                <div class="d-flex gap-2">
+                    <a (click)="changeLanguage('pt')"><img src="./../../assets/images/linkedin/flag-br.png" class="flag"
+                            alt="Bandeira do Brasil" style="width: 33px; height: 33px;"></a>
+                    <!-- <a href=""><img src="./../../assets/images/linkedin/flag-uk.png" alt="Bandeira do Reino Unido" style="width: 33px; height: 33px;"></a> -->
+                    <a (click)="changeLanguage('en')"><img src="./../../assets/images/linkedin/flag-us.png" class="flag"
+                            alt="Bandeira do Estados Unidos" style="width: 33px; height: 33px;"></a>
+                </div>
+                <a class="btn btn-primary btn-para-empresas align-items-center scale"
+                    href="https://wa.me/11992067102?text=Vim%20pelo%20site%20e%20gostaria%20de%20saber%20sobre%20o%20plano%20para%20empresas."
+                    target="_blank">
+                    <p class="fw-medium fs-6 mb-0 px-1 py-1">{{'empresas' | translate}} <svg class="ps-1" width="20"
+                            height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <g clip-path="url(#clip0_198_5)">
+                                <path fill-rule="evenodd" clip-rule="evenodd"
+                                    d="M20.4631 3.488C18.2171 1.24 15.2311 0.001 12.0501 0C5.49513 0 0.160129 5.334 0.157129 11.892C0.156129 13.988 0.704129 16.034 1.74513 17.838L0.0571289 24L6.36113 22.346C8.09813 23.294 10.0541 23.793 12.0441 23.794H12.0491C18.6031 23.794 23.9391 18.459 23.9421 11.901C23.9441 8.724 22.7081 5.735 20.4631 3.488ZM12.0501 21.785H12.0461C10.2721 21.785 8.53313 21.308 7.01513 20.407L6.65413 20.193L2.91313 21.174L3.91213 17.526L3.67713 17.152C2.68713 15.578 2.16513 13.759 2.16613 11.892C2.16813 6.442 6.60313 2.008 12.0551 2.008C14.6951 2.008 17.1771 3.038 19.0431 4.906C20.9091 6.775 21.9361 9.258 21.9351 11.899C21.9321 17.351 17.4981 21.785 12.0501 21.785ZM17.4721 14.382C17.1751 14.233 15.7141 13.514 15.4411 13.415C15.1691 13.316 14.9711 13.266 14.7721 13.563C14.5731 13.86 14.0051 14.53 13.8311 14.729C13.6581 14.927 13.4841 14.952 13.1871 14.803C12.8901 14.654 11.9321 14.341 10.7971 13.328C9.91413 12.54 9.31713 11.567 9.14413 11.269C8.97113 10.971 9.12613 10.811 9.27413 10.663C9.40813 10.53 9.57113 10.316 9.72013 10.142C9.87013 9.97 9.91913 9.846 10.0191 9.647C10.1181 9.449 10.0691 9.275 9.99413 9.126C9.91913 8.978 9.32513 7.515 9.07813 6.92C8.83713 6.34 8.59213 6.419 8.40913 6.41C8.23613 6.401 8.03813 6.4 7.83913 6.4C7.64113 6.4 7.31913 6.474 7.04713 6.772C6.77513 7.07 6.00713 7.789 6.00713 9.251C6.00713 10.714 7.07213 12.127 7.22013 12.325C7.36813 12.523 9.31513 15.525 12.2961 16.812C13.0051 17.118 13.5591 17.301 13.9901 17.438C14.7021 17.664 15.3501 17.632 15.8621 17.556C16.4331 17.471 17.6201 16.837 17.8681 16.143C18.1161 15.449 18.1161 14.853 18.0411 14.73C17.9671 14.605 17.7691 14.531 17.4721 14.382Z"
+                                    fill="white" />
+                            </g>
+                            <defs>
+                                <clipPath id="clip0_198_5">
+                                    <rect width="24" height="24" fill="white" />
+                                </clipPath>
+                            </defs>
+                        </svg></p>
+                </a>
+            </div>
+        </div>
+        <img src="./../../assets/images/linkedin/katelline-header.png" alt="Katelline Curvelo"
+            class="w-100 position-absolute d-none d-md-block teste">
+        <div class="bg-linkedin d-flex align-items-center">
+            <div class="container" style="z-index: 2;">
+                <div class="row">
+                    <div class="col-md-7 col-xl-5 col-12">
+                        <h1 class="fs-1">{{'header.title' | translate}} <br><span style="color: #418DFF;"
+                                class="fw-bold">{{'header.title2' | translate}}</span></h1>
+                        <!-- <h1 class="fs-1">Seu LinkedIn pode <br>trabalhar por você. <br><span style="color: #418DFF;"
+                            class="fw-bold">Aproveite!</span></h1> -->
+                        <p class="text-justify">
+                            {{'header.subtitle' | translate}}
+                        </p>
+
+                        <div class="d-flex mt-4 align-items-center gap-3">
+                            <a class="btn btn-primary btn-learn-more scale" href="consultoria-linkedin#katelline">
+                                <p class="fw-medium fs-6 mb-0 px-5 py-1">{{'header.button' | translate}}</p>
+                            </a>
+                            <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Backhand%20Index%20Pointing%20Left%20Light%20Skin%20Tone.png"
+                                alt="Backhand Index Pointing Left Light Skin Tone" width="50" height="50" />
+                        </div>
+                    </div>
+                    <div class="d-flex justify-content-center">
+                        <img src="./../../assets/images/linkedin/katelline-header-mobile.png" alt="Katelline Curvelo"
+                            class="pt-5 w-50 d-md-none" style="min-width: 294px; border-radius: 10px;">
+                    </div>
+                </div>
+            </div>
+        </div>
+        <img class="header-blur" src="../../../assets/images/linkedin/header-blur.png" alt="">
+    </section>
+
+    <section id="katelline">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6 col-12 align-content-center d-none d-lg-block" style="text-align: center;">
+                    <img src="../../../assets/images/linkedin/katelline-img.png" alt="Katelline Curvelo"
+                        class="img-katelline h-auto rounded w-100">
+                </div>
+                <div class="col-lg-6 col-12 align-content-center">
+                    <div>
+
+                        <span class="fs-5 text-gray">{{'iam.title' | translate}}</span>
+                        <div class="d-flex align-items-baseline">
+                            <h2 class="text-sublime" style="font-size: 40px;">{{'nomeKatelline' | translate}} <img
+                                    src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand%20Light%20Skin%20Tone.png"
+                                    alt="Waving Hand Light Skin Tone" width="50" height="50" /></h2>
+                        </div>
+                        <div class="pb-3">
+                            <img src="../../../assets/images/linkedintopvoice.png" alt="Linkedin Top Voice" style="width: 35%;
+          max-width: 220px; min-width: 220px;">
+                        </div>
+                        <p class="fs-5 text-justify">
+                            {{'iam.subtitle' | translate}}
+                        </p>
+                    </div>
+                </div>
+                <div class="col-lg-6 col-12 align-content-center d-lg-none text-center mt-4">
+                    <img src="../../../assets/images/linkedin/katelline-img.png" alt="Katelline Curvelo"
+                        class="w-100 h-auto rounded">
+                </div>
+            </div>
+        </div>
+        <img class="katteline-blur" src="../../../assets/images/linkedin/katteline-blur.png" alt="">
+    </section>
+
+    <section id="linkedin">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6 col-12 align-content-center">
+                    <div>
+                        <div class="d-flex align-items-center gap-2">
+                            <h2 class="text-sublime" style="font-size: 40px;"> {{'linkedin.title' | translate}}</h2>
+                            <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Face%20with%20Monocle.png"
+                                alt="Face with Monocle" width="33" height="33" />
+                        </div>
+
+                        <p class="fs-5 text-justify">
+                            <span class="fw-bold" style="color: #418DFF;">{{'linkedin.subtitleBold' |
+                                translate}}</span>{{'linkedin.subtitle' | translate}}
+                        </p>
+                        <ul>
+                            <li><span style="color: #418DFF; font-size: 18px;" class="fw-bold">{{'linkedin.number1' |
+                                    translate}}</span>
+                                {{'linkedin.textNumber1' | translate}}</li>
+                            <li><span style="color: #418DFF; font-size: 18px;" class="fw-bold">{{'linkedin.number2' |
+                                    translate}}</span>
+                                {{'linkedin.textNumber2' | translate}}</li>
+                            <li><span style="color: #418DFF; font-size: 18px;" class="fw-bold">{{'linkedin.number3' |
+                                    translate}}</span>
+                                {{'linkedin.textNumber3' | translate}}<span style="color: #418DFF; font-size: 18px;"
+                                    class="fw-bold">{{'linkedin.number4' | translate}}</span> {{'linkedin.textNumber4' |
+                                translate}}</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="col-lg-6 col-12 align-content-center text-center position-relative z-1 mt-4">
+                    <img src="../../../assets/images/linkedin/katelline-linkedin.png" alt="LinkedIn da Katelline"
+                        class="h-auto rounded w-100">
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="duvidas" class="position-relative">
+        <img class="ajudar-blur" src="../../../assets/images/linkedin/ajudar-blur.png" alt="">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="d-lg-flex justify-content-around blue-card px-4">
+                    <div>
+                        <div class="d-flex gap-1">
+                            <h4> {{'ajudar.title' | translate}}</h4>
+                            <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png"
+                                alt="Rocket" width="33" height="33" />
+                        </div>
+                        <p>{{'ajudar.subtitle' | translate}}</p>
+
+                        <ul class="check-ul-white">
+                            <li>{{'ajudar.list.item1' | translate}} </li>
+                            <li>{{'ajudar.list.item2' | translate}}
+                            </li>
+                            <li>{{'ajudar.list.item3' | translate}}
+                            </li>
+                            <li>{{'ajudar.list.item4' | translate}}
+                            </li>
+                            <li>{{'ajudar.list.item5' | translate}}
+                            </li>
+                            <li>{{'ajudar.list.item6' | translate}}
+                            </li>
+                            <li>{{'ajudar.list.item7' | translate}}
+                            </li>
+                            <li>{{'ajudar.list.item8' | translate}}
+                            </li>
+                            <li>{{'ajudar.list.item9' | translate}}<br> {{'ajudar.list.item9.1' | translate}} <br>
+                                {{'ajudar.list.item9.2' | translate}}
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div>
+                        <img src="../../../assets/images/linkedin/possoteajudar-img.png"
+                            alt="Celular com a tela acesa com o logo do LinkedIn" class="possoteajudar-img w-100">
+                    </div>
+
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="investimento">
+        <div class="container">
+            <div class="row">
+                <div class="text-center pb-5">
+                    <div class="d-flex justify-content-center gap-2">
+                        <h2>{{'investimento.title' | translate}}</h2>
+                        <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Fire.png"
+                            alt="Fire" width="33" height="33" />
+                    </div>
+
+                    <span class="fs-5 text-gray">{{'investimento.subtitle' | translate}}</span>
+                </div>
+
+                <div class="cards-container">
+                    <div class="card">
+                        <div class="card-header pt-4">
+                            <h3 class="fs-6 mb-0">{{'investimento.connectIn.title' | translate}}</h3>
+                        </div>
+                        <div class="card-body">
+                            <p class="fs-6">{{'investimento.connectIn.subtitle' | translate}}</p>
+                            <ul class="check-ul">
+                                <li>{{'investimento.connectIn.item1' | translate}}</li>
+                                <li>{{'investimento.connectIn.item2' | translate}}</li>
+                            </ul>
+                        </div>
+                        <div class="btn-container">
+                            <a class="btn-investimento fw-bold scale"
+                                href="https://wa.me/11992067102?text=Vim%20pelo%20site%20e%20gostaria%20de%20saber%20sobre%20o%20plano%20ConnectIn."
+                                target="_blank">{{'investimento.button' | translate}}</a>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-header pt-4">
+                            <h3 class="fs-6 mb-0">{{'investimento.buildIn.title' | translate}}</h3>
+                        </div>
+                        <div class="card-body">
+                            <p class="fs-6">{{'investimento.buildIn.subtitle' | translate}}</p>
+                            <ul class="check-ul">
+                                <li class="fw-bold">{{'investimento.buildIn.item1' | translate}}</li>
+                                <li>{{'investimento.buildIn.item2' | translate}}</li>
+                            </ul>
+                        </div>
+                        <div class="btn-container">
+                            <a class="btn-investimento fw-bold scale"
+                                href="https://wa.me/11992067102?text=Vim%20pelo%20site%20e%20gostaria%20de%20saber%20sobre%20o%20plano%20BuildIn."
+                                target="_blank">{{'investimento.button' | translate}}</a>
+                        </div>
+                        <img class="card-blur" src="../../../assets/images/linkedin/card-blur.png" alt="">
+                    </div>
+                    <div class="card card-blue">
+                        <div class="card-header pt-4 d-flex align-items-center gap-2">
+                            <h3 class="fs-6 mb-0">{{'investimento.leadIn.title' | translate}}</h3><img
+                                src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Exploding%20Head.png"
+                                alt="Exploding Head" width="25" height="25" />
+                        </div>
+                        <div class="card-body">
+                            <p class="fs-6">{{'investimento.leadIn.subtitle' | translate}}</p>
+                            <ul class="check-ul-white">
+                                <li class="fw-bold">{{'investimento.buildIn.item1' | translate}}</li>
+                                <li>{{'investimento.leadIn.item2' | translate}}</li>
+                                <li>{{'investimento.leadIn.item3' | translate}}</li>
+                                <li>{{'investimento.leadIn.item4' | translate}}</li>
+                                <li>{{'investimento.leadIn.item5' | translate}}</li>
+                                <li>{{'investimento.leadIn.item6' | translate}}</li>
+                                <li>{{'investimento.leadIn.item7' | translate}}</li>
+                            </ul>
+
+                        </div>
+                        <div class="btn-container">
+                            <a class="btn-investimento fw-bold scale"
+                                href="https://wa.me/11992067102?text=Vim%20pelo%20site%20e%20gostaria%20de%20saber%20sobre%20o%20plano%20LeadIn."
+                                target="_blank">{{'investimento.button' | translate}}</a>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+        <img class="big-blur" src="../../../assets/images/linkedin/big-blur.png" alt="">
+    </section>
+
+    <section id="formulario">
+        <div class="container">
+            <div class="row">
+                <div class=" pt-5 pb-3 d-flex justify-content-center gap-2 align-items-center">
+                    <h2>{{'duvidas.title' | translate}}</h2>
+                    <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Thinking%20Face.png"
+                        alt="Thinking Face" width="33" height="33" />
+                </div>
+                <div class="d-flex justify-content-center">
+                    <div class="accordion pb-5">
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapseOne" aria-expanded="false" aria-controls="collapseOne">
+                                    {{'duvidas.quest1' | translate}}
+                                </button>
+                            </h2>
+                            <div id="collapseOne" class="accordion-collapse collapse"
+                                data-bs-parent="#accordionExample">
+                                <div class="accordion-body">
+                                    {{'duvidas.resp1' | translate}}
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                                    {{'duvidas.quest2' | translate}}
+                                </button>
+                            </h2>
+                            <div id="collapseTwo" class="accordion-collapse collapse"
+                                data-bs-parent="#accordionExample">
+                                <div class="accordion-body">
+                                    {{'duvidas.resp2.title' | translate}}
+                                    <br><br>
+                                    ✅ {{'duvidas.resp2.connectIn.title' | translate}}<br>
+                                    • {{'duvidas.resp2.connectIn.text1' | translate}}<br>
+                                    • {{'duvidas.resp2.connectIn.text2' | translate}}<br>
+                                    • {{'duvidas.resp2.connectIn.text3' | translate}}<br>
+                                    • {{'duvidas.resp2.connectIn.text4' | translate}}<br><br>
+
+                                    ✅ {{'duvidas.resp2.leadIn.title' | translate}}<br>
+                                    • {{'duvidas.resp2.leadIn.text1' | translate}}<br>
+                                    • {{'duvidas.resp2.leadIn.text2' | translate}}<br>
+                                    • {{'duvidas.resp2.leadIn.text3' | translate}}<br><br>
+
+                                    ✅ {{'duvidas.resp2.leadIn.title' | translate}}<br>
+                                    • {{'duvidas.resp2.leadIn.text1' | translate}}<br>
+                                    • {{'duvidas.resp2.leadIn.text2' | translate}}<br>
+                                    • {{'duvidas.resp2.leadIn.text3' | translate}}<br>
+                                    • {{'duvidas.resp2.leadIn.text4' | translate}}<br>
+                                    • {{'duvidas.resp2.leadIn.text5' | translate}}<br>
+                                    • {{'duvidas.resp2.leadIn.text6' | translate}}<br>
+                                    • {{'duvidas.resp2.leadIn.text7' | translate}}<br>
+                                    • {{'duvidas.resp2.leadIn.text8' | translate}}<br>
+
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                                    {{'duvidas.quest3' | translate}}
+                                </button>
+                            </h2>
+                            <div id="collapseThree" class="accordion-collapse collapse"
+                                data-bs-parent="#accordionExample">
+                                <div class="accordion-body">
+                                    {{'duvidas.resp3.title' | translate}} <br>
+                                    • {{'duvidas.resp3.connectIn' | translate}}<br>
+                                    • {{'duvidas.resp3.buildIn' | translate}}<br>
+                                    • {{'duvidas.resp3.leadIn' | translate}}
+
+
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
+                                    {{'duvidas.quest4' | translate}}
+                                </button>
+                            </h2>
+                            <div id="collapseFour" class="accordion-collapse collapse"
+                                data-bs-parent="#accordionExample">
+                                <div class="accordion-body">
+                                    {{'duvidas.resp4' | translate}}
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer class="d-flex flex-column justify-content-center align-items-center pt-3 pb-2 gap-2 text-center">
+        <div class="d-flex gap-2">
+            <a href="https://www.linkedin.com/in/katellinecurvelo/" target="_blank">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                        <linearGradient id="gradiente" x1="0%" y1="0%" x2="0%" y2="100%">
+                            <stop offset="0%" stop-color="#418DFF" />
+                            <stop offset="100%" stop-color="#0442A0" />
+                        </linearGradient>
+                    </defs>
+                    <g clip-path="url(#clip0_179_346)">
+                        <path
+                            d="M16.9954 17.0615H14.0398V12.4031C14.0398 11.2922 14.0202 9.86276 12.5026 9.86276C10.9633 9.86276 10.7274 11.0726 10.7274 12.323V17.0615H7.77282V7.48164H10.6105V8.79041H10.6498C11.2287 7.79523 12.304 7.20069 13.4491 7.24323C16.445 7.24323 16.9964 9.22667 16.9964 11.8056L16.9954 17.0615ZM4.43782 6.17187C3.4903 6.17187 2.72265 5.39927 2.72265 4.44564C2.72265 3.492 3.4903 2.7194 4.43782 2.7194C5.38534 2.7194 6.15299 3.492 6.15299 4.44564C6.15299 5.39927 5.38534 6.17187 4.43782 6.17187ZM5.91513 17.0615H2.95658V7.48164H5.91513V17.0615ZM18.4688 -0.0425768H1.47141C0.668376 -0.05148 0.00982906 0.596477 0 1.40469V18.582C0.00982906 19.3912 0.668376 20.0391 1.47141 20.0302H18.4688C19.2738 20.0401 19.9353 19.3922 19.9461 18.582V1.4037C19.9343 0.593509 19.2728 -0.0544478 18.4688 -0.0435661"
+                            fill="url(#gradiente)" />
+                    </g>
+                    <defs>
+                        <clipPath id="clip0_179_346">
+                            <rect width="20" height="20" fill="white" />
+                        </clipPath>
+                    </defs>
+                </svg>
+
+            </a>
+            <a href="https://www.instagram.com/kaacurvelo/">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                        <linearGradient id="gradiente" x1="0%" y1="0%" x2="0%" y2="100%">
+                            <stop offset="0%" stop-color="#418DFF" />
+                            <stop offset="100%" stop-color="#0442A0" />
+                        </linearGradient>
+                    </defs>
+                    <g clip-path="url(#clip0_179_337)">
+                        <path
+                            d="M10 1.80167C12.67 1.80167 12.9867 1.81167 14.0408 1.86C15.1308 1.91 16.2533 2.15833 17.0475 2.9525C17.8492 3.75417 18.09 4.86583 18.14 5.95917C18.1883 7.01333 18.1983 7.33 18.1983 10C18.1983 12.67 18.1883 12.9867 18.14 14.0408C18.0908 15.125 17.8367 16.2583 17.0475 17.0475C16.2458 17.8492 15.135 18.09 14.0408 18.14C12.9867 18.1883 12.67 18.1983 10 18.1983C7.33 18.1983 7.01333 18.1883 5.95917 18.14C4.88333 18.0908 3.735 17.8308 2.9525 17.0475C2.155 16.25 1.91 15.1275 1.86 14.0408C1.81167 12.9867 1.80167 12.67 1.80167 10C1.80167 7.33 1.81167 7.01333 1.86 5.95917C1.90917 4.87917 2.16583 3.73917 2.9525 2.9525C3.7525 2.1525 4.86833 1.91 5.95917 1.86C7.01333 1.81167 7.33 1.80167 10 1.80167ZM10 0C7.28417 0 6.94333 0.0116667 5.87667 0.06C4.33083 0.130833 2.79583 0.560833 1.67833 1.67833C0.556667 2.8 0.130833 4.33167 0.06 5.87667C0.0116667 6.94333 0 7.28417 0 10C0 12.7158 0.0116667 13.0567 0.06 14.1233C0.130833 15.6675 0.5625 17.2067 1.67833 18.3217C2.79917 19.4425 4.33333 19.8692 5.87667 19.94C6.94333 19.9883 7.28417 20 10 20C12.7158 20 13.0567 19.9883 14.1233 19.94C15.6683 19.8692 17.205 19.4383 18.3217 18.3217C19.4442 17.1992 19.8692 15.6683 19.94 14.1233C19.9883 13.0567 20 12.7158 20 10C20 7.28417 19.9883 6.94333 19.94 5.87667C19.8692 4.33083 19.4383 2.795 18.3217 1.67833C17.2025 0.559167 15.6642 0.13 14.1233 0.06C13.0567 0.0116667 12.7158 0 10 0Z"
+                            fill="url(#gradiente)" />
+                        <path
+                            d="M9.99999 4.86499C7.16416 4.86499 4.86499 7.16416 4.86499 9.99999C4.86499 12.8358 7.16416 15.135 9.99999 15.135C12.8358 15.135 15.135 12.8358 15.135 9.99999C15.135 7.16416 12.8358 4.86499 9.99999 4.86499ZM9.99999 13.3333C8.15916 13.3333 6.66666 11.8408 6.66666 9.99999C6.66666 8.15916 8.15916 6.66666 9.99999 6.66666C11.8408 6.66666 13.3333 8.15916 13.3333 9.99999C13.3333 11.8408 11.8408 13.3333 9.99999 13.3333Z"
+                            fill="url(#gradiente)" />
+                        <path
+                            d="M15.3384 5.86167C16.0012 5.86167 16.5384 5.32441 16.5384 4.66167C16.5384 3.99893 16.0012 3.46167 15.3384 3.46167C14.6757 3.46167 14.1384 3.99893 14.1384 4.66167C14.1384 5.32441 14.6757 5.86167 15.3384 5.86167Z"
+                            fill="url(#gradiente)" />
+                    </g>
+                    <defs>
+                        <clipPath id="clip0_179_337">
+                            <rect width="20" height="20" fill="white" />
+                        </clipPath>
+                    </defs>
+                </svg>
+
+            </a>
+            <a href="https://wa.me/11992067102" target="_blank"><svg width="20" height="20" viewBox="0 0 24 24"
+                    fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                        <linearGradient id="gradiente" x1="0%" y1="0%" x2="0%" y2="100%">
+                            <stop offset="0%" stop-color="#418DFF" />
+                            <stop offset="100%" stop-color="#0442A0" />
+                        </linearGradient>
+                    </defs>
+
+                    <g clip-path="url(#clip0_198_5)">
+                        <path fill-rule="evenodd" clip-rule="evenodd"
+                            d="M20.4631 3.488C18.2171 1.24 15.2311 0.001 12.0501 0C5.49513 0 0.160129 5.334 0.157129 11.892C0.156129 13.988 0.704129 16.034 1.74513 17.838L0.0571289 24L6.36113 22.346C8.09813 23.294 10.0541 23.793 12.0441 23.794H12.0491C18.6031 23.794 23.9391 18.459 23.9421 11.901C23.9441 8.724 22.7081 5.735 20.4631 3.488ZM12.0501 21.785H12.0461C10.2721 21.785 8.53313 21.308 7.01513 20.407L6.65413 20.193L2.91313 21.174L3.91213 17.526L3.67713 17.152C2.68713 15.578 2.16513 13.759 2.16613 11.892C2.16813 6.442 6.60313 2.008 12.0551 2.008C14.6951 2.008 17.1771 3.038 19.0431 4.906C20.9091 6.775 21.9361 9.258 21.9351 11.899C21.9321 17.351 17.4981 21.785 12.0501 21.785ZM17.4721 14.382C17.1751 14.233 15.7141 13.514 15.4411 13.415C15.1691 13.316 14.9711 13.266 14.7721 13.563C14.5731 13.86 14.0051 14.53 13.8311 14.729C13.6581 14.927 13.4841 14.952 13.1871 14.803C12.8901 14.654 11.9321 14.341 10.7971 13.328C9.91413 12.54 9.31713 11.567 9.14413 11.269C8.97113 10.971 9.12613 10.811 9.27413 10.663C9.40813 10.53 9.57113 10.316 9.72013 10.142C9.87013 9.97 9.91913 9.846 10.0191 9.647C10.1181 9.449 10.0691 9.275 9.99413 9.126C9.91913 8.978 9.32513 7.515 9.07813 6.92C8.83713 6.34 8.59213 6.419 8.40913 6.41C8.23613 6.401 8.03813 6.4 7.83913 6.4C7.64113 6.4 7.31913 6.474 7.04713 6.772C6.77513 7.07 6.00713 7.789 6.00713 9.251C6.00713 10.714 7.07213 12.127 7.22013 12.325C7.36813 12.523 9.31513 15.525 12.2961 16.812C13.0051 17.118 13.5591 17.301 13.9901 17.438C14.7021 17.664 15.3501 17.632 15.8621 17.556C16.4331 17.471 17.6201 16.837 17.8681 16.143C18.1161 15.449 18.1161 14.853 18.0411 14.73C17.9671 14.605 17.7691 14.531 17.4721 14.382Z"
+                            fill="url(#gradiente)" />
+                    </g>
+
+                    <defs>
+                        <clipPath id="clip0_198_5">
+                            <rect width="24" height="24" fill="white" />
+                        </clipPath>
+                    </defs>
+                </svg>
+
+            </a>
+            <a href="https://youtube.com/@kaacurvelo?si=KqFfOGSWqF45qKSd"><svg width="28" height="26"
+                    viewBox="0 0 34 26" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                        <linearGradient id="gradiente" x1="0%" y1="0%" x2="0%" y2="100%">
+                            <stop offset="0%" stop-color="#418DFF" />
+                            <stop offset="100%" stop-color="#0442A0" />
+                        </linearGradient>
+                    </defs>
+
+                    <path
+                        d="M33.2888 4.45351C32.8978 3.00114 31.7461 1.8563 30.2827 1.4677C27.6321 0.763184 17 0.763184 17 0.763184C17 0.763184 6.36792 0.763184 3.71592 1.4677C2.25392 1.8563 1.10217 2.99974 0.711167 4.45351C0 7.08705 0 12.5806 0 12.5806C0 12.5806 0 18.0742 0.711167 20.7077C1.10217 22.1601 2.25392 23.3049 3.71733 23.6935C6.36792 24.398 17 24.398 17 24.398C17 24.398 27.6321 24.398 30.2841 23.6935C31.7461 23.3049 32.8978 22.1615 33.2902 20.7077C34 18.0742 34 12.5806 34 12.5806C34 12.5806 34 7.08705 33.2888 4.45351ZM13.5235 17.5695V7.59168L22.4088 12.5806L13.5235 17.5695Z"
+                        fill="url(#gradiente)" />
+                </svg>
+
+            </a>
+        </div>
+        <p class="fs-6">{{'footer1' | translate}} <a class="fw-bold" href="https://kcaexecutiva.com" target="_blank"
+                style="color: rgba(65, 141, 255, 1); text-decoration: none;">{{'nomeKatelline' | translate}}
+            </a>{{'footer2' | translate}}</p>
+    </footer>
+</main>

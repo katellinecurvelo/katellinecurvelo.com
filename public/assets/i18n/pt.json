@@ -1,0 +1,118 @@
+{
+  "titlePage": "LinkedIn",
+  "nomeKatelline": "Katelline Curvelo",
+  "nav": "OS PRINCIPAIS NEGÓCIOS E OPORTUNIDADES ESTÃO NO LINKEDIN. NÃO PERCA MAIS TEMPO!",
+  "empresas": "Para empresas",
+  "header": {
+    "title": "Seu LinkedIn pode trabalhar por você.",
+    "title2": "Aproveite!",
+    "subtitle": "Transformamos seu LinkedIn em uma ferramenta estratégica para ampliar sua rede, atrair oportunidades e fortalecer sua presença no mercado. Com um perfil otimizado, você se destaca, gera conexões valiosas e impulsiona sua carreira.",
+    "button": "Saiba mais"
+  },
+  "iam": {
+    "title": "Quem sou eu?",
+    "subtitle": "Secretária Executiva de formação, com MBA em Gestão de Negócios, especialista em Gestão de Projetos e Processos, possuo mais de 14 anos de bagagem profissional, tendo atuado em diferentes setores, como: Eventos, Metalúrgica, TV/Entretenimento, Big Four/Auditoria, Direito, ONG, Pharma, Energy, e Benefícios. Reuniu sua experiência em diferentes players enxergando o que todos eles têm em comum e quais suas principais dores, para trazer em seu livro, treinamentos, mentorias e consultorias soluções personalizadas para saná-las de forma simples e eficaz."
+  },
+  "linkedin": {
+    "title": "O que é LinkedIn?",
+    "subtitleBold": "A maior rede profissional do mundo",
+    "subtitle": ", com mais de 1 bilhão de usuários em 200 países e territórios.",
+    "number1": "87%",
+    "textNumber1": "dos recrutadores utilizam o LinkedIn regularmente para buscar candidatos.",
+    "number2": "50 milhões",
+    "textNumber2": "de pessoas procuram empregos no LinkedIn a cada semana, destacando sua importância como ferramenta de busca de emprego.",
+    "number3": "122 milhões",
+    "textNumber3": "de usuários conseguiram entrevistas de emprego através do LinkedIn, e ",
+    "number4": "35 milhões foram contratados",
+    "textNumber4": "por meio de conexões na plataforma."
+  },
+  "ajudar": {
+    "title": "Como eu posso te ajudar?",
+    "subtitle": "Estratégias certeiras para alavancar sua carreira.",
+    "list": {
+      "item1": "Análise de Perfil Profissional",
+      "item2": "Relatório de Melhorias",
+      "item3": "Construção e edição de perfis",
+      "item4": "Consultoria de posicionamento profissional",
+      "item5": "Gerenciamento de perfil",
+      "item6": "Artigos relacionados à sua área de atuação",
+      "item7": "Postagens",
+      "item8": "Candidatura à vagas em potencial",
+      "item9": "InMail: Ferramenta de email para contato",
+      "item9.1": "direto e estratégico com pessoas que",
+      "item9.2": "você ainda não tem conexão."
+    }
+  },
+  "investimento": {
+    "title": "Investimento",
+    "subtitle": "Escolha seu plano, maximize seus resultados!",
+    "button": "Falar com consultor",
+    "connectIn": {
+      "title": "ConnectIn",
+      "subtitle": "Um diagnóstico completo para alinhar a presença no LinkedIn com seus objetivos.",
+      "item1": "Análise detalhada do perfil pessoal no LinkedIn.",
+      "item2": "Criação de um relatório de recomendações personalizadas, incluindo estratégias para otimização do perfil, branding e engajamento."
+    },
+    "buildIn": {
+      "title": "BuildIn",
+      "subtitle": "Construção e personalização completa do seu perfil no LinkedIn, pronta para você começar a se destacar.",
+      "item1": "Tudo do Pacote ConnectIN.",
+      "item2": "Criação ou reformulação de do seu perfil profissional, alinhados aos objetivos de carreira."
+    },
+    "leadIn": {
+      "title": "LeadIn",
+      "subtitle": "Gestão estratégica do LinkedIn para atrair recrutadores, fortalecer o seu perfil e encontrar oportunidades reais.",
+      "item1": "Tudo do Pacote BuildIN.",
+      "item2": "Gerenciamento completo do perfil profissional",
+      "item3": "Planejamento, criação e publicação de conteúdo estratégico.",
+      "item4": "Interação direta com conexões e recrutadores qualificados.",
+      "item5": "Resposta a mensagens e monitoramento constante.",
+      "item6": "Busca ativa por oportunidades de trabalho.",
+      "item7": "Candidatura à vagas em potencial."
+    }
+  },
+  "duvidas": {
+    "title": "Dúvidas frequentes",
+    "quest1": "Para quem é essa consultoria?",
+    "resp1": "A consultoria é para profissionais e empresas que desejam otimizar sua presença no LinkedIn de forma estratégica. Seja para conquistar novas oportunidades de trabalho, fortalecer o networking ou aumentar a visibilidade da marca no mercado, temos soluções personalizadas para cada necessidade.",
+    "quest2": "Como funciona a consultoria?",
+    "resp2": {
+      "title": "A consultoria funciona em três formatos, dependendo do plano contratado:",
+      "connectIn": {
+        "title": "Plano ConnectIn (Análise e Relatório de Recomendação)",
+        "text1": "Para profissionais e empresas que já possuem um perfil no LinkedIn ou que ainda não criaram um.",
+        "text2": "Após a contratação, analisamos o perfil existente ou a necessidade de criação com base nas respostas do questionário inicial.",
+        "text3": "Elaboramos um relatório detalhado de recomendações estratégicas, alinhado aos objetivos do cliente.",
+        "text4": "Prazo de entrega: até duas semanas."
+      },
+      "buildIn": {
+        "title": "Plano BuildIn (Criação ou Otimização de Perfil)",
+        "text1": "Inclui todo o processo do ConnectIn (análise e relatório de recomendações, com prazo de duas semanas).",
+        "text2": "Após a entrega do relatório, nossa equipe constrói ou atualiza o perfil profissional e/ou a página da empresa no LinkedIn, garantindo um posicionamento estratégico e otimizado.",
+        "text3": "Prazo adicional: mais duas semanas para a construção ou otimização do perfil."
+      },
+      "leadIn": {
+        "title": "Plano LeadIn (Gestão Contínua)",
+        "text1": "Inclui todo o processo do BuildIn (análise, relatório e construção/otimização do perfil, totalizando quatro semanas iniciais).",
+        "text2": "Após esse período, iniciamos a gestão do perfil profissional ou da página da empresa, incluindo:",
+        "text3": "Postagens estratégicas.",
+        "text4": "Interação com a comunidade.",
+        "text5": "Participação em grupos de interesse.",
+        "text6": "Networking com recrutadores, clientes ou parceiros estratégicos.",
+        "text7": "Envio de mensagens e acompanhamento de engajamento.",
+        "text8": "O serviço de gestão é mensal, e o cliente recebe relatórios mensais com métricas e resultados da estratégia aplicada."
+      }
+    },
+    "quest3": "Quanto tempo dura a consultoria?",
+    "resp3": {
+      "title": "O tempo de duração varia de acordo com o plano contratado:",
+      "connectIn": "ConnectIn: duas semanas para a entrega da análise e do relatório de recomendações.",
+      "buildIn": "BuildIn: quatro semanas (duas semanas para análise + duas semanas para construção ou atualização do perfil).",
+      "leadIn": "LeadIn: Após as quatro semanas iniciais de estruturação, inicia-se a gestão contínua do perfil, que funciona como uma assinatura mensal."
+    },
+    "quest4": "Preciso ter experiência prévia com LinkedIn?",
+    "resp4": "Não! A consultoria é para todos, desde iniciantes que nunca usaram a plataforma até profissionais e empresas que já possuem perfis ativos, mas querem melhorá-los. O processo é guiado e explicamos tudo de forma simples e prática para que você consiga extrair o máximo do LinkedIn"
+  },
+  "footer1": "Acompanhe",
+  "footer2": " e evolua na carreira e no desenvolvimento pessoal."
+}

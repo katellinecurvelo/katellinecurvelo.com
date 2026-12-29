@@ -1,0 +1,118 @@
+{
+  "titlePage": "LinkedIn",
+  "nomeKatelline": "Katelline Curvelo",
+  "nav": "THE MAIN BUSINESSES AND OPPORTUNITIES ARE ON LINKEDIN. DON'T WASTE MORE TIME!",
+  "empresas": "For businesses",
+  "header": {
+    "title": "Your LinkedIn can work for you.",
+    "title2": "Start now!",
+    "subtitle": "We transform your LinkedIn into a strategic tool to expand your network, attract opportunities, and strengthen your market presence. With an optimized profile, you stand out, create valuable connections, and boost your career.",
+    "button": "Learn more"
+  },
+  "iam": {
+    "title": "Who am I?",
+    "subtitle": "An Executive Secretary by training, with an MBA in Business Management, specializing in Project and Process Management, I have over 14 years of professional experience, having worked in different sectors such as Events, Metallurgy, TV/Entertainment, Big Four/Audit, Law, NGOs, Pharma, Energy, and Benefits. I have gathered experience from different players, identifying what they have in common and their main challenges, to bring customized solutions through my book, training, mentorship, and consulting services that solve them simply and effectively."
+  },
+  "linkedin": {
+    "title": "What is LinkedIn?",
+    "subtitleBold": "The world's largest professional network ",
+    "subtitle": "with over 1 billion users in 200 countries and territories.",
+    "number1": "87%",
+    "textNumber1": "of recruiters regularly use LinkedIn to find candidates.",
+    "number2": "50 million",
+    "textNumber2": "people search for jobs on LinkedIn every week, highlighting its importance as a job search tool.",
+    "number3": "122 million",
+    "textNumber3": "users have secured job interviews through LinkedIn, and ",
+    "number4": "35 million were hired",
+    "textNumber4": "through connections on the platform."
+  },
+  "ajudar": {
+    "title": "How can I help you?",
+    "subtitle": "Effective strategies to boost your career.",
+    "list": {
+      "item1": "Professional Profile Analysis",
+      "item2": "Improvement Report",
+      "item3": "Profile creation and editing",
+      "item4": "Professional positioning consulting",
+      "item5": "Profile management",
+      "item6": "Articles related to your field",
+      "item7": "Posts",
+      "item8": "Applying for potential job openings",
+      "item9": "InMail: Email tool for contact",
+      "item9.1": "direct and strategic with people",
+      "item9.2": "you are not yet connected with."
+    }
+  },
+  "investimento": {
+    "title": "Investment",
+    "subtitle": "Choose your plan, maximize your results!",
+    "button": "Talk to a consultant",
+    "connectIn": {
+      "title": "ConnectIn",
+      "subtitle": "A complete diagnosis to align your LinkedIn presence with your goals.",
+      "item1": "Detailed analysis of your personal LinkedIn profile.",
+      "item2": "Creation of a personalized recommendation report, including strategies for profile optimization, branding, and engagement."
+    },
+    "buildIn": {
+      "title": "BuildIn",
+      "subtitle": "Complete construction and customization of your LinkedIn profile, ready for you to start standing out.",
+      "item1": "Everything included in the ConnectIN package.",
+      "item2": "Creation or revision of your professional profile, aligned with career objectives."
+    },
+    "leadIn": {
+      "title": "LeadIn",
+      "subtitle": "Strategic LinkedIn management to attract recruiters, strengthen your profile, and find real opportunities.",
+      "item1": "Everything included in the BuildIN package.",
+      "item2": "Complete professional profile management.",
+      "item3": "Planning, creation, and publication of strategic content.",
+      "item4": "Direct interaction with connections and qualified recruiters.",
+      "item5": "Responding to messages and constant monitoring.",
+      "item6": "Active job opportunity search.",
+      "item7": "Applying for potential job openings."
+    }
+  },
+  "duvidas": {
+    "title": "Frequently Asked Questions",
+    "quest1": "Who is this consulting service for?",
+    "resp1": "The consulting service is for professionals and companies that want to optimize their LinkedIn presence strategically. Whether to secure new job opportunities, strengthen networking, or increase brand visibility in the market, we offer personalized solutions for each need.",
+    "quest2": "How does the consulting service work?",
+    "resp2": {
+      "title": "The consulting service works in three formats, depending on the chosen plan:",
+      "connectIn": {
+        "title": "ConnectIn Plan (Analysis and Recommendation Report)",
+        "text1": "For professionals and companies who already have a LinkedIn profile or have yet to create one.",
+        "text2": "After hiring, we analyze the existing profile or the need for creation based on initial questionnaire responses.",
+        "text3": "We prepare a detailed report with strategic recommendations aligned with the client's goals.",
+        "text4": "Delivery time: up to two weeks."
+      },
+      "buildIn": {
+        "title": "BuildIn Plan (Profile Creation or Optimization)",
+        "text1": "Includes the entire ConnectIn process (analysis and recommendation report, delivered within two weeks).",
+        "text2": "After delivering the report, our team builds or updates the professional profile and/or company page on LinkedIn, ensuring a strategic and optimized positioning.",
+        "text3": "Additional time: two more weeks for profile creation or optimization."
+      },
+      "leadIn": {
+        "title": "LeadIn Plan (Continuous Management)",
+        "text1": "Includes the entire BuildIn process (analysis, report, and profile creation/optimization, totaling four initial weeks).",
+        "text2": "After this period, we begin managing the professional profile or company page, including:",
+        "text3": "Strategic posts.",
+        "text4": "Community interaction.",
+        "text5": "Participation in interest groups.",
+        "text6": "Networking with recruiters, clients, or strategic partners.",
+        "text7": "Sending messages and tracking engagement.",
+        "text8": "The management service is monthly, and the client receives monthly reports with metrics and results of the applied strategy."
+      }
+    },
+    "quest3": "How long does the consulting service last?",
+    "resp3": {
+      "title": "The duration depends on the chosen plan:",
+      "connectIn": "ConnectIn: two weeks for the delivery of the analysis and recommendation report.",
+      "buildIn": "BuildIn: four weeks (two weeks for analysis + two weeks for profile creation or update).",
+      "leadIn": "LeadIn: After the initial four weeks of structuring, continuous profile management begins, functioning as a monthly subscription."
+    },
+    "quest4": "Do I need prior experience with LinkedIn?",
+    "resp4": "No! The consulting service is for everyone, from beginners who have never used the platform to professionals and companies with active profiles who want to improve them. The process is guided, and we explain everything in a simple and practical way so that you can get the most out of LinkedIn."
+  },
+  "footer1": "Follow",
+  "footer2": " and advance in your career and personal development."
+}

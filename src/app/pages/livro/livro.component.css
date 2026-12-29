@@ -1,0 +1,319 @@
+.wrapper {
+  overflow-x: hidden;
+  color: white;
+  font-family: "Onest", serif !important;
+}
+
+.text-gold {
+  background: linear-gradient(179.76deg, #C29226 -75.94%, #B27D0F -44.11%, #D9B14A -1.72%, #FADE7B 37.72%, #DAB74F 70.68%, #C7972B 116.63%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.place-items-center{
+  place-items: center;
+}
+
+.marquee-container {
+  width: 100%;
+  overflow: hidden;
+  background-color: #23a5c1;
+  color: white;
+}
+
+.marquee-text {
+  display: inline-block;
+  animation: marquee 140s linear infinite;
+  margin-top: 1rem;
+}
+
+.bg-livro {
+  background-image: url("/assets/images/livro-projeto/teste-fundo-livro.png");
+  background-size: cover;
+  background-repeat: no-repeat;
+  /* background-position: bottom; */
+  height: 934px;
+  width: 100%;
+}
+
+.bg-kc {
+  background-image: url("/assets/images/livro-projeto/mesh-gradient.png");
+  background-size: cover;
+  background-repeat: no-repeat;
+  height: 100%;
+  width: 100%;
+}
+
+#form {
+  background-image: url("/assets/images/livro-projeto/mesh-gradient-2.png");
+  background-size: cover;
+  background-repeat: no-repeat;
+  height: 100%;
+  width: 100%;
+  background-position: bottom right;
+}
+
+.date-time-div{
+  background: linear-gradient(270deg, #217AAA 0%, #25BDCE 100%);
+}
+
+.date{
+  color: rgba(1, 17, 43, 0.5);
+  background-color: white;
+  border-radius: 10px;
+  padding: 10px 20px;
+  margin-right: 10px;
+}
+
+.btn-livro {
+  background-image: linear-gradient(45deg, #fa6406, #f6890e, #f0ad03);
+  background-size: 400% 200%;
+  animation: 2s ease-in-out infinite textura;
+  color: white;
+  box-shadow: 0 72px 80px rgba(246, 137, 14, 0.14),
+    0 30.08px 33.422px rgba(246, 137, 14, 0.1),
+    0 16.082px 17.869px rgba(246, 137, 14, 0.08),
+    0 9.016px 10.017px rgba(246, 137, 14, 0.07),
+    0 4.788px 5.32px rgba(246, 137, 14, 0.06),
+    0 1.992px 2.214px rgba(246, 137, 14, 0.04);
+  border: none;
+  padding: 10px 34px;
+  margin: 4px 2px;
+  width: 82%;
+  transition: all 0.3s ease-in-out;
+}
+
+.btn-comprar:hover,
+.btn-livro:hover {
+  scale: 1.1;
+}
+
+.btn-comprar {
+  background: linear-gradient(90deg, #3f9924 0%, #69ff3c 100%);
+  color: white;
+  border: none;
+  padding: 20px 34px;
+  margin: 4px 2px;
+  width: 75%;
+  box-shadow: 0 72px 80px rgba(30, 209, 91, 0.14),
+    0 30.08px 33.422px rgba(30, 209, 91, 0.1),
+    0 16.082px 17.869px rgba(30, 209, 91, 0.08),
+    0 9.016px 10.017px rgba(30, 209, 91, 0.07),
+    0 4.788px 5.32px rgba(30, 209, 91, 0.06),
+    0 1.992px 2.214px rgba(30, 209, 91, 0.04);
+  background-size: 400% 200%;
+  animation: 2s ease-in-out infinite textura;
+  transition: all 0.3s ease-in-out;
+}
+
+.text-sublime {
+  text-decoration: underline;
+  text-decoration-color: #e6ca70;
+  text-decoration-thickness: 4px;
+  text-underline-offset: 8px;
+}
+
+.card {
+  background: linear-gradient(270deg, #217aaa 0%, #25bdce 100%);
+  border-radius: 10px;
+  margin-bottom: 19px;
+  border: none;
+}
+
+
+#aprender .card {
+  width: 334px;
+  height: 236px;
+}
+
+#aprender .btn-livro{
+  width: 45%;
+}
+
+#depoimentos .card {
+  width: 100%;
+  height: 100%;
+}
+
+#depoimentos .card-body {
+  padding-left: 0;
+}
+
+.card-title {
+  font-size: 60px;
+  font-weight: bold;
+  color: transparent;
+  -webkit-text-stroke: 3px #e6ca70; /* Contorno */
+}
+
+.card-text {
+  color: white;
+}
+
+.img-depoimento {
+  width: 65px;
+  height: 65px;
+  border-radius: 10px;
+}
+
+.border-red {
+  border: 2px solid red;
+}
+
+input {
+  height: 59px;
+  border-radius: 10px;
+  padding-left: 14px;
+  width: 75%;
+}
+
+footer {
+  background: linear-gradient(270deg, #217AAA 0%, #25BDCE 100%);
+  background-attachment: fixed;
+}
+
+footer svg {
+  cursor: pointer;
+}
+
+@media (min-width: 992px) {
+  .col-lg-4 {
+      width: 44.333333% !important;
+  }
+}
+
+@media(max-width: 1199px){
+  .card{
+    width: 100% !important;
+    height: 100% !important;
+  }
+}
+
+@media (max-width: 992px) {
+  input {
+    width: 100%;
+  }
+
+  .btn-success {
+    width: 100% !important;
+    margin-bottom: 40px;
+  }
+
+  #aprender .btn-livro{
+    width: 60%;
+  }
+
+  .btn-comprar{
+    width: 100%;
+  }
+
+  .capa-livro{
+    width: 100% !important;
+  }
+  .bg-kc{
+    background-image: url("/assets/images/livro-projeto/Group_19.png");
+  }
+
+  .spacing-bg-kc{
+    padding: 60px 0px !important;
+  }
+  
+}
+
+@media(max-width: 768px){
+  #aprender .btn-livro{
+    width: 100%;
+  }
+
+  #livro .btn-livro{
+    width: 100%;
+  }
+
+  /* .capa-livro{
+    width: 75% !important;
+  } */
+}
+
+@media(min-width: 1000px){
+  .bg-livro {
+    height: 100vh;
+    background-attachment: fixed;
+  }
+}
+
+@media(min-width: 1400px){
+  #aprender .card {
+    width: 400px;
+    height: 236px;
+  }
+
+  h3 {
+    font-size: 2.5rem;
+  }
+}
+
+@media(min-width: 1400px) and (max-width: 1500px){
+
+  .texto-header {
+    margin-left: 110px;
+  }
+}
+
+@media(min-width: 1400px){
+
+  .container-header {
+    padding-left: 110px;
+  }
+  #depoimentos {
+    padding: 70px 0 100px 0 !important;
+  }
+}
+
+@media(min-width: 1300px){
+
+  #form {
+    padding: 100px 0 100px 0;
+  }
+}
+.spacing-bg-kc{
+  padding: 120px 0px;
+}
+
+.livro-responsive{
+  display: none;
+}
+
+@media(max-width: 1000px){
+  .bg-livro {
+    background-image: url("/assets/images/livro-projeto/fundo-mobile.png");
+    /* background-size: cover; */
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 934px;
+    width: 100%;
+    
+  }
+  .livro-responsive{
+  display: block !important;
+  }  
+}
+
+@keyframes marquee {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
+
+@keyframes textura {
+  0%,
+  100% {
+    background-position: 0 0;
+  }
+  50% {
+    background-position: 100% 0;
+  }
+}

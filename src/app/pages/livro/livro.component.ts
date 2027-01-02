@@ -1,44 +1,23 @@
 import { CommonModule, isPlatformBrowser } from '@angular/common';
-import { Component, Inject, OnInit, PLATFORM_ID } from '@angular/core';
-import {
-  FormBuilder,
-  FormGroup,
-  ReactiveFormsModule,
-  Validators,
-} from '@angular/forms';
+import { Component, Inject, PLATFORM_ID } from '@angular/core';
 import { Title, Meta } from '@angular/platform-browser';
-import emailjs from '@emailjs/browser';
-import { LivroService } from '../../services/livro.service';
-import { NgxMaskDirective, NgxMaskPipe } from 'ngx-mask';
 
 
 @Component({
   selector: 'app-livro',
   standalone: true,
-  imports: [ReactiveFormsModule, CommonModule, NgxMaskDirective],
+  imports: [CommonModule],
   templateUrl: './livro.component.html',
   styleUrl: './livro.component.css',
 })
-export class LivroComponent implements OnInit {
-  public form!: FormGroup;
-  public submitted = false;
+export class LivroComponent {
+  public readonly linkCompra =
+    'https://www.amazon.com.br/qualquer-projeto-garantir-execu%C3%A7%C3%A3o-Portuguese/dp/B0DXK5BC9N';
 
-   date = new Date();
-   dataFormatada = `${this.date.toLocaleDateString('pt-BR')} ${this.date.toLocaleTimeString('pt-BR', {
-    hour: '2-digit',
-    minute: '2-digit',
-    hour12: false
-  })}`;
-
-  constructor(@Inject(PLATFORM_ID) private platformId: any,private formBuilder: FormBuilder, private titleService: Title, private meta: Meta, private livroService: LivroService) {
+  constructor(@Inject(PLATFORM_ID) private platformId: any,private titleService: Title, private meta: Meta) {
     this.titleService.setTitle('Como tirar qualquer projeto do papel');
     this.setMetaTags();
     this.updateFavicon('/assets/images/livro-projeto/favicon.ico');
-  }
-
-  ngOnInit() {
-    this.initForm();
-    // this.loadFacebookPixel();
   }
 
   setMetaTags() {
@@ -57,42 +36,6 @@ export class LivroComponent implements OnInit {
     this.meta.updateTag({ property: 'og:type', content: 'website' });
     this.meta.updateTag({property: 'keywords', content: 'livro, projetos, papel, planejamento, execução, sucesso, conquistas, ideias, adiar, passo a passo, transformar, conquistas reais, primeiro passo, rumo ao sucesso, katelline curvelo' });
 
-  }
-
-  get f() {
-    return this.form.controls;
-  }
-
-  initForm() {
-    this.form = this.formBuilder.group({
-      nome: ['', [Validators.required]],
-      email: ['', [Validators.required, Validators.email]],
-      telefone: ['', [Validators.required]],
-      created: ['']
-    });
-  }
-
-  async enviarFormulario() {
-    this.form.patchValue({ created: this.dataFormatada });
-    this.submitted = true;
-    emailjs.init('Y238dI0Nor345keZM');
-    if (this.form.invalid) {
-      return;
-    }
-    window.open(
-      'https://www.amazon.com.br/qualquer-projeto-garantir-execu%C3%A7%C3%A3o-Portuguese/dp/B0DXK5BC9N/ref=sr_1_1?crid=NY2UHHHVFPHU&dib=eyJ2IjoiMSJ9.wYO6xe0O8NLlOCAEgo1hs-KnEKuHzIpaJPktVvD-Fv7GjHj071QN20LucGBJIEps.-oOzo5zw6lBCFIaBZ4Y2xq1-NvnpZ-dM_UadUWlMSvs&dib_tag=se&keywords=como+tirar+qualquer+projeto+de+papel&qid=1740525796&sprefix=%2Caps%2C194&sr=8-1&ufe=app_do%3Aamzn1.fos.6d798eae-cadf-45de-946a-f477d47705b9',
-      '_blank'
-    );
-    // Envio para o CRM
-    this.livroService.enviarFormulario(this.form.value).subscribe();
-    // Envio para o e-mail
-     let response = await emailjs.send('service_rlixmaz', 'template_hsbto0n', {
-       nome: this.form.value.nome,
-       email: this.form.value.email,
-       telefone: this.form.value.telefone,
-     });
-    this.form.reset();
-    this.submitted = false;
   }
 
     updateFavicon(faviconUrl: string) {

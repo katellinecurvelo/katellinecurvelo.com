@@ -26,7 +26,7 @@
           </p>
 
           <div class="d-flex mt-4">
-            <a class="btn btn-livro" href="livro-projetos#form">
+            <a class="btn btn-livro" [href]="linkCompra" target="_blank" rel="noopener">
               <p class="fw-bold fs-5 mb-0">EU QUERO TIRAR MEU <br> PROJETO DO PAPEL!</p>
             </a>
           </div>
@@ -139,7 +139,7 @@
           </div>
         </div>
         <div class="d-flex justify-content-center pb-5">
-          <a class="btn btn-livro" href="livro-projetos#form">
+          <a class="btn btn-livro" [href]="linkCompra" target="_blank" rel="noopener">
             <p class="fw-bold fs-5 mb-0">EU QUERO TIRAR MEU <br> PROJETO DO PAPEL!</p>
           </a>
         </div>
@@ -206,26 +206,17 @@
 
   </section>
 
-  <!-- Section Form -->
+  <!-- Section Compra -->
   <section id="form">
     <div class="container pb-5">
       <div class="row" style="padding: 40px 0px">
         <div class="col-md-6 col-12">
           <h3 class="fw-bold mb-5">Adquira o livro agora e <p class="text-gold d-inline">resgate 1 hora grátis de consultoria</p> com a autora. <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Backhand%20Index%20Pointing%20Down%20Light%20Skin%20Tone.png" alt="Backhand Index Pointing Down Light Skin Tone" width="30" height="30" /></h3>
           <div>
-            <form [formGroup]="form" (ngSubmit)="enviarFormulario()">
-              <input class="mb-2" type="text" name="nome" placeholder="Nome" formControlName="nome"
-              [ngClass]="{'border-red': this.submitted && this.f['nome'].errors}" >                   
-              <input class="mb-2" type="email" name="email" placeholder="Seu melhor e-mail" formControlName="email"
-              [ngClass]="{'border-red': this.submitted && this.f['email'].errors}">
-              <input class="mb-2" type="tel" name="telefone" placeholder="Telefone" formControlName="telefone"
-                 mask="+00 (00) 00000-0000" [dropSpecialCharacters]="true"
-                 [ngClass]="{'border-red': this.submitted && this.f['telefone'].errors}">
-
-              <input type="hidden" name="created" formControlName="created" />
-
-              <input type="submit" value="Enviar" class="btn btn-comprar mt-3"/>
-            </form>
+            <a class="btn btn-comprar mt-3" [href]="linkCompra" target="_blank" rel="noopener">
+              <p class="fw-bold fs-5 mb-0">COMPRAR NA AMAZON</p>
+            </a>
+            <p class="mt-4 mb-0">Após a compra, envie o comprovante para <strong>adm&#64;consultoriakc.com</strong> para receber as orientações do bônus.</p>
           </div>
         </div>
         <div class="col-md-6 col-12 align-content-center text-center mt-5 mt-md-0">

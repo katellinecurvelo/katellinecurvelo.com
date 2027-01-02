@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow:
 
-Sitemap: https://katellinecurvelo.com/sitemap.xml
+Sitemap: https://www.katellinecurvelo.com/sitemap.xml
